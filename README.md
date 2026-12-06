@@ -1,7 +1,7 @@
 <!--
   Profile README — mehedyhjony
   Renders on https://github.com/mehedyhjony only when this repo is named exactly "mehedyhjony".
-  Every image service below was verified live; see SETUP.md before swapping any URL.
+  Every image service below was verified live; keep themes uniform if you swap one.
 -->
 
 <div align="center">
@@ -9,7 +9,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Mehedy&fontSize=56&fontColor=ffffff&fontAlignY=34&desc=Developer%20%C2%B7%20Bug%20Hunter%20%C2%B7%20OSINT&descAlignY=57&descSize=18&animation=fadeIn" width="100%" alt="header" />
 
 <a href="https://github.com/mehedyhjony">
-  <img src="https://github.com/mehedyhjony.png" width="132" height="132" alt="Mehedy" style="border-radius:50%;border:3px solid #2c5364" />
+  <img src="https://github.com/mehedyhjony.png" width="132" height="132" alt="Mehedy" />
 </a>
 
 <h1>Hi, I'm Mehedy 👋</h1>
