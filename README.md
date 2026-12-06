@@ -169,9 +169,9 @@ Everything here is for **authorised testing only**: my own lab, bug bounty scope
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehedyhjony/README/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mehedyhjony/README/output/snake.svg" />
-  <img src="https://raw.githubusercontent.com/mehedyhjony/README/output/snake.svg" width="100%" alt="contribution snake" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehedyhjony/mehedyhjony/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mehedyhjony/mehedyhjony/output/snake.svg" />
+  <img src="https://raw.githubusercontent.com/mehedyhjony/mehedyhjony/output/snake.svg" width="100%" alt="contribution snake" />
 </picture>
 
 </div>
